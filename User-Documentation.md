@@ -2,8 +2,6 @@
 
 Uplifted is a WordPress theme for churches.
 
-The Amplify Theme uses the AudioTheme WordPress plugin that adds discography, gig, and video management to your website. The Amplify theme was built to support the latest version of AudioTheme, offering a site-wide jukebox, multiple page layouts, and theme options to customize the look and feel of your website.
-
 ## Setup
 
 ### Setup Uplifted
