@@ -16,7 +16,35 @@ Uplifted is a WordPress theme for churches.
 
 ## Uplifted Theme Features
 
-### Feature 1
+### Sermons
+
+What would a church theme be without a way to manage sermons? Uplifted provides a powerful but easy to use interface, to manage your sermons. 
+
+**Add New Sermon**
+
+**Topics**
+
+**Books**
+
+**Series**
+
+**Speakers**
+
+**Tags**
+
+### Events
+
+Uplifted makes it easy to inform your congregation of events. With this simple event management feature, no one will ever forget what's going at your church.
+
+**Add New Event**
+
+### Locations
+
+Not every church has one building and Uplifted has got you covered. Have 3 church campuses? No problem, setup the locations and inform your congregation where they can worship.
+
+### People (Church Team Management)
+
+Many churches have multiple pastors and multiple leaders in their ministries. Uplifted offers an easy way to managing the people leading your church.
 
 ### Styles Powered by Sass + Foundation 4
 
