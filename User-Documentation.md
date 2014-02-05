@@ -29,7 +29,7 @@ What would a church theme be without a way to manage sermons? Uplifted provides 
 
 **Topics**
 
-*** Add New Topic***
+***Add New Topic***
 
 1. Go to Sermons > Topics
 2. Enter Name (Required)
