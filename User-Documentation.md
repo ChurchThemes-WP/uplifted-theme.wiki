@@ -62,7 +62,7 @@ What would a church theme be without a way to manage sermons? Uplifted provides 
 
 **Speakers**
 
-***Add New Speakers***
+***Add New Speaker***
 
 1. Go to Sermons > Speakers
 2. Enter Name (Required)
@@ -74,7 +74,7 @@ What would a church theme be without a way to manage sermons? Uplifted provides 
 
 **Tags**
 
-***Add New Tags***
+***Add New Tag***
 
 1. Go to Sermons > Tags
 2. Enter Name (Required)
