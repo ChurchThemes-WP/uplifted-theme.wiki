@@ -90,6 +90,12 @@ Uplifted makes it easy to inform your congregation of events. With this simple e
 
 **Add New Event**
 
+1. Go to Events > Add New
+2. Enter Name (Required)
+3. Enter a description (Optional)
+5. Click Add Tag
+
+
 ### Locations
 
 Not every church has one building and Uplifted has got you covered. Have 3 church campuses? No problem, setup the locations and inform your congregation where they can worship.
