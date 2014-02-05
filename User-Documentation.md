@@ -22,15 +22,67 @@ What would a church theme be without a way to manage sermons? Uplifted provides 
 
 **Add New Sermon**
 
+1. Go to Sermons > Add New
+2. Enter a title (Required)
+3. Enter a description (Optional)
+4. Click Save Draft or Publish
+
 **Topics**
+
+*** Add New Topic***
+
+1. Go to Sermons > Topics
+2. Enter Name (Required)
+3. You can either have WordPress automatically generate the slug based off the topic title or customize it here (Optional)
+4. Select a parent topic if you want to nest a specific topic under another topic (Optional)
+5. Enter a description (Optional)
+6. Click Add Topic
 
 **Books**
 
+***Add New Book***
+
+1. Go to Sermons > Books
+2. Enter Name (Required)
+3. You can either have WordPress automatically generate the slug based off the book title or customize it here (Optional)
+4. Select a parent book if you want to nest a specific book under another book (Optional)
+5. Enter a description (Optional)
+6. Click Add Book
+
 **Series**
+
+***Add New Series***
+
+1. Go to Sermons > Series
+2. Enter Name (Required)
+3. You can either have WordPress automatically generate the slug based off the series title or customize it here (Optional)
+4. Select a parent topic if you want to nest a specific series under another series (Optional)
+5. Enter a description (Optional)
+6. Click Add Series
 
 **Speakers**
 
+***Add New Speakers***
+
+1. Go to Sermons > Speakers
+2. Enter Name (Required)
+3. You can either have WordPress automatically generate the slug based off the speaker title or customize it here (Optional)
+4. Select a parent speaker if you want to nest a specific topic under another speaker (Optional)
+5. Enter a description (Optional)
+6. Click Add Speaker
+
+
 **Tags**
+
+***Add New Tags***
+
+1. Go to Sermons > Tags
+2. Enter Name (Required)
+3. You can either have WordPress automatically generate the slug based off the tag title or customize it here (Optional)
+4. Enter a description (Optional)
+5. Click Add Tag
+
+
 
 ### Events
 
