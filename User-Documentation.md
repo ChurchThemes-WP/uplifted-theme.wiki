@@ -93,12 +93,24 @@ Uplifted makes it easy to inform your congregation of events. With this simple e
 1. Go to Events > Add New
 2. Enter Name (Required)
 3. Enter a description (Optional)
-5. Click Add Tag
+5. Click Add Event
 
 
 ### Locations
 
 Not every church has one building and Uplifted has got you covered. Have 3 church campuses? No problem, setup the locations and inform your congregation where they can worship.
+
+1. Go to Locations > Add New
+2. Enter Name (Required)
+3. Enter a description (Optional)
+4. Add an address
+5. Select the checkbox if you would like the direction link to be displayed
+6. Add a phone number
+7. Add service times
+8. There is also an option for setting the Latitude and Longitude, enter those coordinates if you'd like to manually add those.
+9. Select the map type you want displayed
+10. Set the map zoom level.
+11. Then publish your location.
 
 ### People (Church Team Management)
 
