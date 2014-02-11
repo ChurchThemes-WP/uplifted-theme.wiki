@@ -67,7 +67,7 @@ What would a church theme be without a way to manage sermons? Uplifted provides 
 1. Go to Sermons > Speakers
 2. Enter Name (Required)
 3. You can either have WordPress automatically generate the slug based off the speaker title or customize it here (Optional)
-4. Select a parent speaker if you want to nest a specific topic under another speaker (Optional)
+4. Select a parent speaker if you want to nest a specific speaker under another speaker (Optional)
 5. Enter a description (Optional)
 6. Click Add Speaker
 
@@ -107,14 +107,34 @@ Not every church has one building and Uplifted has got you covered. Have 3 churc
 5. Select the checkbox if you would like the direction link to be displayed
 6. Add a phone number
 7. Add service times
-8. There is also an option for setting the Latitude and Longitude, enter those coordinates if you'd like to manually add those.
+8. There is also an option for setting the Latitude and Longitude, enter those coordinates if you'd like to manually add those
 9. Select the map type you want displayed
-10. Set the map zoom level.
-11. Then publish your location.
+10. Set the map zoom level
+11. Then publish your location
 
 ### People (Church Team Management)
 
 Many churches have multiple pastors and multiple leaders in their ministries. Uplifted offers an easy way to managing the people leading your church.
+
+#### Add People
+
+1. Go to People > Add New
+2. Enter Name (Required)
+3. Enter a description (Optional)
+4. Enter person details
+5. Select group by clicking the checkbox
+6. Set the order within the attributes box. The people will display based of the standard order of 0,1,2,3,etc.
+6. Go to Set Featured Image to apply a profile photo to this person
+
+#### Groups
+
+1. Go to People > Groups
+2. Enter Name (Required)
+3. You can either have WordPress automatically generate the slug based off the group title or customize it here (Optional)
+4. Select a parent group if you want to nest a specific group under another group (Optional)
+5. Enter a description (Optional)
+6. Click Add Groups
+
 
 ### Styles Powered by Sass + Foundation 4
 
