@@ -131,7 +131,7 @@ Many churches have multiple pastors and multiple leaders in their ministries. Up
 1. Go to People > Groups
 2. Enter Name (Required)
 3. You can either have WordPress automatically generate the slug based off the group title or customize it here (Optional)
-4. Select a parent group if you want to nest a specific group under another group (Optional)
+4. Select a parent group, if you want to nest a specific group under another group (Optional)
 5. Enter a description (Optional)
 6. Click Add Groups
 
