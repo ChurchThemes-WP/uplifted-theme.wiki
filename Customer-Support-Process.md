@@ -36,7 +36,6 @@ If you need browser info, send them to a site like [What Browser Am I Using?](ht
 
 1. Before closing the ticket, ask if you can help them with anything else.
 
-1. If they need help with another issue, go back to Step 1.
+     1. If they need help with another issue, go back to Step 1.
 1. Close the ticket.
 
-1. Contact GitHub API Training Shop Blog About
