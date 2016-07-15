@@ -13,4 +13,4 @@ We handle all our support requests through Help Scout.
 * Anyone else’s plugins, free or paid
 * Anyone else’s themes
 * We do not edit theme code on a per-customer basis, this gets messy real quickly, if there is a fix we can implement for all customers that makes sense for the direction of the product, then do that, if not, we tell the customer it is not something we can help with
-* complicated CSS issues (in some cases, it’s ok to provide a simple CSS fix for maybe making font sizes bigger or changing margin or padding on a container but this is the exception, not the rule)
+* Complicated CSS issues (in some cases, it’s ok to provide a simple CSS fix for maybe making font sizes bigger or changing margin or padding on a container but this is the exception, not the rule)
