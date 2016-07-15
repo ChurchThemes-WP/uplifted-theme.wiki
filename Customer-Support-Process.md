@@ -24,13 +24,13 @@ If you need browser info, send them to a site like [What Browser Am I Using?](ht
 
 1. If the user requires more advanced support than you can provide or takes more time, let them know you will be opening a support ticket for the development team and will get back to them. Assign the ticket to the developer responsible.
 
-1. Project Manager/Support Agent. Create an Issue in Github for the repository of the theme in question. Add all pertinent information: customer details, browser info, screenshots of the issue, video, steps to reproduce. This will help the developer understand the full scope of the problem.
+     1. **Project Manager/Support Agent**. Create an Issue in Github for the repository of the theme in question. Add all pertinent information: customer details, browser info, screenshots of the issue, video, steps to reproduce. This will help the developer understand the full scope of the problem.
 
-1. Developer. Within 4-6 business hours of being assigned an issue, review the issue and provide an estimated time to complete. Once the developer has completed the issue, they will push it to either a local stage site or live theme demo and ZIP file and update the theme version number on UpThemes.com. They will then assign it to the Deployment Manager and label it ready for stage/prod.
+     1. **Developer**. Within 4-6 business hours of being assigned an issue, review the issue and provide an estimated time to complete. Once the developer has completed the issue, they will push it to either a local stage site or live theme demo and ZIP file and update the theme version number on UpThemes.com. They will then assign it to the Deployment Manager and label it `ready for stage/prod`.
 
-1. Deployment Manager. Once the Deployment Manager has deployed the fixes, they will assign the issue to the Project Manager/Support Agent and label the issue ready for qa.
+     1. **Deployment Manager**. Once the Deployment Manager has deployed the fixes, they will assign the issue to the Project Manager/Support Agent and label the issue `ready for qa`.
 
-1. Project Manager/Support Agent. The Project Manager/Support Agent will review and once everything is verified, they will close the issue and respond to the customer and if it originated from Trac, update Trac.
+     1. **Project Manager/Support Agent**. The Project Manager/Support Agent will review and once everything is verified, they will close the issue and respond to the customer and if it originated from Trac, update Trac.
 
 1. Respond to the customer and reference any support documents for their theme if they may have skipped that step and the issue relates to an item that is covered in our documents.
 
