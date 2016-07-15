@@ -2,22 +2,23 @@
 
      1. If the user is from WordPress.com, send them to the new WordPress.com Theme Support area. If the question is specific to the theme you can send them to the individual forum for example: https://premium-themes.forums.wordpress.com/forum/yumblog
 
-1. If the user isn't from WordPress.com, move along.
+     1. If the user isn't from WordPress.com, move along.
 
-1. If the user is asking a question for a potential sale, answer question providing links to Knowledgebase to make it easy.
+     1. If the user is asking a question for a potential sale, answer question providing links to Knowledgebase to make it easy.
 
-1. If the email is regarding spam or something not support related, ex: HostGator email, create a note saying 'Please delete' and mark status as 'Pending' and assign to Angela.
+     1. If the email is regarding spam or something not support related, ex: HostGator email, create a note saying 'Please delete' and mark status as 'Pending' and assign to Angela.
 
 1. Tag the request with all appropriate tags in HelpScout. Ex: http://lift.d.pr/eFa0/2jZTUi1K
 
 1. If the user has a valid license key, gather all the information needed to assist the user.
 
-1. Make sure they have the most updated version of the theme
-1. Ask for the site URL if not already provided
-1. Ask what plugins they may be using to see if one is causing a conflict
-1. Ask them to disable all plugins to see if that resolves the issue
-1. If concerning license key ensure they have it activated on the site that they want to receive automatic updates
-1. If you need browser info, send them to a site like What Browser Am I Using?
+* 1. Make sure they have the most updated version of the theme
+* 1. Ask for the site URL if not already provided
+* 1. Ask what plugins they may be using to see if one is causing a conflict
+* 1. Ask them to disable all plugins to see if that resolves the issue
+* 1. If concerning license key ensure they have it activated on the site that they want to receive automatic updates
+
+If you need browser info, send them to a site like What Browser Am I Using?
 
 1. Assess the problem and reply to the customer to ensure they know we received their request and are working on it.
 
