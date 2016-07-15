@@ -12,13 +12,13 @@
 
 1. If the user has a valid license key, gather all the information needed to assist the user.
 
-* 1. Make sure they have the most updated version of the theme
-* 1. Ask for the site URL if not already provided
-* 1. Ask what plugins they may be using to see if one is causing a conflict
-* 1. Ask them to disable all plugins to see if that resolves the issue
-* 1. If concerning license key ensure they have it activated on the site that they want to receive automatic updates
+* Make sure they have the most updated version of the theme
+* Ask for the site URL if not already provided
+* Ask what plugins they may be using to see if one is causing a conflict
+* Ask them to disable all plugins to see if that resolves the issue
+* If concerning license key ensure they have it activated on the site that they want to receive automatic updates
 
-If you need browser info, send them to a site like What Browser Am I Using?
+If you need browser info, send them to a site like [What Browser Am I Using?](http://www.whatbrowseramiusing.co/)?
 
 1. Assess the problem and reply to the customer to ensure they know we received their request and are working on it.
 
