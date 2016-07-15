@@ -1,6 +1,6 @@
 1. Open the new support request and check for existence of a license key in the bottom right corner of the HelpScout sidebar: https://www.evernote.com/shard/s3/sh/20cbbf5a-11b9-47e1-874c-8db1837a84de/0ad31eee256b7a7bf51d047f2d5f3136/
 
-1. If the user is from WordPress.com, send them to the new WordPress.com Theme Support area. If the question is specific to the theme you can send them to the individual forum for example: https://premium-themes.forums.wordpress.com/forum/yumblog
+     1. If the user is from WordPress.com, send them to the new WordPress.com Theme Support area. If the question is specific to the theme you can send them to the individual forum for example: https://premium-themes.forums.wordpress.com/forum/yumblog
 
 1. If the user isn't from WordPress.com, move along.
 
